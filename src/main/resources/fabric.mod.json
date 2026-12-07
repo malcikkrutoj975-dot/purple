@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "superpower",
+  "version": "${version}",
+  "name": "Superpower: Awakening",
+  "description": "A cinematic artifact-powered superpower mod.",
+  "authors": ["Superpower Team"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.awakening.superpower.SuperpowerMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
